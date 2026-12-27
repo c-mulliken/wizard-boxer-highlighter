@@ -70,6 +70,14 @@ node tools/build_model.mjs out
 `node tools/parity.mjs ref.json` compares the result with scikit-learn, where `ref.json` holds
 `{"texts": [...], "p": [...]}` with scikit-learn's probabilities for the same texts.
 
+### Packaging
+
+`tools/package.sh` writes the Chrome Web Store upload to `dist/`. Store artwork is in `docs/store/`.
+
+## Privacy
+
+Page text is processed on your machine and never sent anywhere. See the [privacy policy](PRIVACY.md).
+
 ## License
 
 [MIT](LICENSE). The model weights are derived from Wizard Boxer, © 2026 Benjamin Recht, also
