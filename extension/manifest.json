@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Wizard Boxer Highlighter",
+  "version": "0.1.0",
+  "description": "Highlights passages that look AI-generated, using the open-source Wizard Boxer linear classifier. Runs entirely on your machine.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Wizard Boxer Highlighter" },
+  "content_scripts": [
+    { "matches": ["http://*/*", "https://*/*"], "js": ["content.js"], "css": ["content.css"], "run_at": "document_idle" }
+  ]
+}
